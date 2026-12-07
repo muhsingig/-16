@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dayum Burgers · Smashburgers in Pali Hill, Bandra West</title>
+  <meta name="description" content="Smashed buff patties, lacey edges and Dayum sauce in Pali Hill, Bandra West. Open every day, 11 AM to 11:45 PM. Order on WhatsApp or build your own." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <meta property="og:title" content="Dayum Burgers · Bandra West" />
+  <meta property="og:description" content="Smashburgers in Pali Hill, Bandra West. Order on WhatsApp or build your own." />
+  <meta property="og:image" content="assets/ig/hero.jpg" />
+  <link rel="preload" as="image" href="assets/ig/hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Lilita+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/bag.css" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <svg id="defs" width="0" height="0" aria-hidden="true" style="position:absolute"></svg>
+  <a class="skip" href="#menu">Skip to the menu</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Dayum Burgers, home">
+      <span class="logo-badge" data-face="44"></span>
+      <span class="logo-text"><b>DAYUM</b><i>BURGERS</i></span>
+    </a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="build.html">Build yours</a>
+      <a href="#smash">How we smash</a>
+      <a href="#visit">Visit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="status" data-status><b>Checking…</b></span>
+    <button class="bag-btn" data-bag-open aria-label="Open bag">Bag <span class="bag-dot" data-bag-count>0</span></button>
+    <button class="burger-menu" id="menuToggle" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>The smashiest smash&shy;burgers</h1>
+        <p class="lede">Dayum Burgers, Pali Hill, Bandra West. Buff patties smashed thin on the flat-top until the edges go lacey, with cheddar, onions, gherkins and Dayum sauce in a brioche bun.</p>
+        <div class="cta">
+          <a class="btn green big" href="#menu">See the menu</a>
+          <a class="btn ghost big" href="build.html">Build your own</a>
+        </div>
+        <p class="hero-note"><span data-status-text>Open every day, 11 AM – 11:45 PM</span>. Pickup in Pali Hill, delivery around Bandra.</p>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/ig/hero.jpg" alt="A Double Dayum with lacey patties, cheddar and gherkins" width="960" height="1200" fetchpriority="high" />
+      </figure>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu" aria-labelledby="menuTitle">
+      <header class="sec-head">
+        <h2 class="shout" id="menuTitle">Menu</h2>
+        <p>Tap Add, check out on WhatsApp, and we reply to confirm the total and delivery time.</p>
+      </header>
+      <div class="burgers" id="burgers"></div>
+
+      <div class="menu-split">
+        <div>
+          <h3 class="shout small">On the side</h3>
+          <div class="sides" id="sides"></div>
+        </div>
+        <div>
+          <h3 class="shout small">Drinks</h3>
+          <div class="drinks" id="drinks"></div>
+        </div>
+      </div>
+      <p class="fine">Prices are from public listings and may have changed. Items marked TBC are priced when we reply.</p>
+    </section>
+
+    <!-- BUILD YOUR OWN -->
+    <section class="build" aria-labelledby="buildTitle">
+      <div class="build-copy">
+        <h2 class="shout" id="buildTitle">Build your own</h2>
+        <p>Drag in smash balls, cheddar, jalapeños and gherkins, squeeze on the sauce and close the bun. Each build gets a Bandra street name and a running price, then goes straight into your bag.</p>
+        <a class="btn dark big" href="build.html">Open the builder</a>
+      </div>
+      <a class="build-demo" href="build.html" aria-label="Open the burger builder">
+        <div class="demo-box">
+          <div class="demo-well"><div class="demo-stack" id="demoStack"></div></div>
+          <div class="demo-tag" id="demoTag"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- HOW WE SMASH -->
+    <section class="smash" id="smash" aria-labelledby="smashTitle">
+      <header class="sec-head dark">
+        <h2 class="shout" id="smashTitle">How we smash</h2>
+        <p>Four steps between a ball of buff and a wrapped burger.</p>
+      </header>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visitTitle">
+      <div class="visit-card">
+        <h2 class="shout" id="visitTitle">Visit</h2>
+        <p class="status big" data-status><b>Checking…</b> <span></span></p>
+        <dl>
+          <div><dt>Address</dt><dd data-brand="address"></dd></div>
+          <div><dt>Hours</dt><dd data-brand="hours"></dd></div>
+          <div><dt>Delivery</dt><dd>Around Bandra, straight from us. Further out, order on Zomato.</dd></div>
+          <div><dt>Call</dt><dd><a data-brand="phone" href="#"></a></dd></div>
+        </dl>
+        <div class="row">
+          <a class="btn green" data-brand-href="maps" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn ghost" data-tel href="#">Call us</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map of Perry Cross Road, Bandra West" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src-brand="mapEmbed"></iframe>
+        <span class="pin" aria-hidden="true" data-face="56"></span>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faqTitle">
+      <h2 class="shout" id="faqTitle">Questions</h2>
+      <div class="qs">
+        <details>
+          <summary>How does ordering on the site work?</summary>
+          <p>Add things to your bag, tap checkout, and we open WhatsApp with your order typed out. Hit send and we'll reply with the total, delivery time and how to pay. Nothing is charged on this site.</p>
+        </details>
+        <details>
+          <summary>What's in the patty?</summary>
+          <p>Buff. Balled up, smashed thin on the flat-top and left alone until the edges go crisp and lacey. Want chicken instead? The Growlin Chicken is crunchy fried chicken breast with a sauce that bites back.</p>
+        </details>
+        <details>
+          <summary>Where do you deliver?</summary>
+          <p>Around Bandra, straight from our kitchen in Pali Hill. If you're further out, order through <a href="https://www.zomato.com/mumbai/dayum-burgers-pali-hill-bandra-west" target="_blank" rel="noopener">Zomato</a>.</p>
+        </details>
+        <details>
+          <summary>When are you open?</summary>
+          <p>Every day from 11 AM to 11:45 PM, for pickup from Pali Hill or delivery around Bandra.</p>
+        </details>
+        <details>
+          <summary>How is a custom build priced?</summary>
+          <p>It starts at ₹199 for one patty with cheddar, onions, gherkins and Dayum sauce. Extra patties, extra cheese and the hot stuff add a little on top. The builder shows the running price, and we confirm the final number on WhatsApp.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="ig" aria-labelledby="igTitle">
+      <header class="sec-head">
+        <h2 class="shout" id="igTitle"><a data-brand-href="instagram" target="_blank" rel="noopener">@getdayum</a></h2>
+        <p>New drops, limited specials and the hours, posted first on Instagram.</p>
+      </header>
+      <div class="ig-grid" id="igGrid"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div><h4>Address</h4><p data-brand="address"></p></div>
+      <div><h4>Hours</h4><p data-brand="hours"></p></div>
+      <div><h4>Order</h4><p><a data-brand="phone" href="#"></a><br /><a data-brand-href="zomato" target="_blank" rel="noopener">Zomato</a></p></div>
+      <div><h4>Elsewhere</h4><p><a data-brand-href="instagram" target="_blank" rel="noopener">Instagram</a><br /><a href="build.html">Burger builder</a></p></div>
+    </div>
+    <p class="foot-word" aria-hidden="true"><span>DAYUM</span></p>
+    <p class="fine">© Dayum Burgers, Bandra West, Mumbai. Menu and prices from public listings; they may change.</p>
+  </footer>
+
+  <button class="bag-bar" data-bag-open aria-label="Open bag"><span>View bag <span class="bag-dot" data-bag-count>0</span></span><b data-bag-total>₹0</b></button>
+  <div class="snack" id="snack" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

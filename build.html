@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Build your own · Dayum Burgers, Bandra West</title>
+  <meta name="description" content="Get yo' Dayum Burgers here. Smashed buff patties, house Dayum sauce and lacey edges, delivering around Bandra West, Mumbai. Build yours." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Lilita+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/bag.css" />
+  <link rel="stylesheet" href="css/builder.css" />
+</head>
+<body>
+  <svg id="defs" width="0" height="0" aria-hidden="true" style="position:absolute"></svg>
+  <div class="steel" aria-hidden="true"></div>
+
+  <div id="stage" class="stage land">
+    <header class="top">
+      <a class="logo" href="index.html" aria-label="Dayum Burgers home">
+        <span class="logo-badge" id="logoBadge"></span>
+        <span class="logo-text"><b>DAYUM</b><i>BURGERS</i></span>
+      </a>
+      <div class="tag"><h1>Build your own burger</h1><span>Pali Hill, Bandra West · open every day 11 AM – 11:45 PM</span></div>
+      <nav>
+        <a class="chip back" href="index.html">← Home</a>
+        <a class="chip" href="index.html#menu">Menu</a>
+        <button class="chip" data-modal="find">Find us</button>
+        <button class="chip icon" id="muteBtn" aria-label="Sound on" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <button class="cart" id="cartBtn" data-bag-open aria-label="Open bag">Bag <b data-bag-count>0</b></button>
+      </nav>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Builder shelves">
+      <button role="tab" data-tab="stack" aria-selected="true">Stack</button>
+      <button role="tab" data-tab="sauce" aria-selected="false">Sauce</button>
+      <button role="tab" data-tab="classic" aria-selected="false">Classics</button>
+      <button role="tab" data-tab="side" aria-selected="false">Sides</button>
+    </div>
+
+    <section class="sauces" aria-label="Sauces and classics">
+      <div class="bottles">
+        <h2 class="shout small">Sauce</h2>
+        <div class="bottle-row" id="sauces"></div>
+      </div>
+      <div class="classics">
+        <h2 class="shout small">Or start from a classic</h2>
+        <div class="tickets" id="tickets"></div>
+      </div>
+    </section>
+
+    <aside class="pantry" aria-label="Ingredients">
+      <h2 class="shout">Stack it</h2>
+      <div class="tubs" id="tubs"></div>
+    </aside>
+
+    <div class="box-zone">
+      <div class="box" id="box">
+        <div class="lid"><span class="lid-face" id="lidFace"></span><span class="lid-strip">DAYUMMMMM</span></div>
+        <div class="tray">
+          <div class="well burger-well" id="burgerWell">
+            <div class="plate"></div>
+            <div class="stack"><div class="stack-inner" id="stackInner"></div></div>
+            <div class="name-tag" id="nameTag"></div>
+            <div class="hint" id="burgerHint"><p class="hint-card">Tap or drag<br />anything in.<br /><span>The bun comes first. Always.</span></p></div>
+          </div>
+          <div class="well side-well" id="sideWell">
+            <div class="side-slot" id="sideSlot"></div>
+            <div class="hint" id="sideHint"><p class="hint-card">Fries? Wings?<br /> A cold one?<br /><span>Tap the right side.</span></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="pops" id="pops" aria-hidden="true"></div>
+      <div class="splash" id="splash" aria-hidden="true">DAYUMMMM!</div>
+    </div>
+
+    <aside class="sides" aria-label="Sides and drinks">
+      <h2 class="shout">On the side</h2>
+      <div class="cups" id="sideCups"></div>
+      <h3 class="shout small">Drinks</h3>
+      <div class="cans" id="cans"></div>
+    </aside>
+
+    <div class="dock">
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <button class="pill green" id="reviewBtn">Review bag</button>
+    </div>
+
+    <div class="receipt" id="receipt" aria-hidden="true">
+      <div class="paper" id="paper"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="x" id="modalClose" aria-label="Close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/builder.js"></script>
+</body>
+</html>
